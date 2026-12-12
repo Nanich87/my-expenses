@@ -8,3 +8,7 @@ hooks/
 Разходи.md
 app/data/seed-rows.ts
 *.apk
+
+# Ключове за подписване / signing keys
+*.jks
+*.keystore

@@ -106,6 +106,27 @@ npm run typecheck     # type check (TypeScript)
 On every push and pull request, GitHub Actions checks formatting and types and builds the APK.
 Download the APK from the run's page (_Artifacts_).
 
+## Releases
+
+Pushing a version tag builds a signed release APK and publishes it as a GitHub Release:
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+The tag sets the app version (`v1.2.3` → versionName `1.2.3`, versionCode `10203`). Release builds
+start with no initial data.
+
+Signing uses these repository secrets (_Settings → Secrets and variables → Actions_):
+
+| Secret                      | Value                                  |
+| --------------------------- | -------------------------------------- |
+| `ANDROID_KEYSTORE_BASE64`   | the keystore file, `base64 -w0 my.jks` |
+| `ANDROID_KEYSTORE_PASSWORD` | keystore password                      |
+| `ANDROID_KEY_ALIAS`         | key alias                              |
+| `ANDROID_KEY_PASSWORD`      | key password                           |
+
 ## License
 
 [MIT](LICENSE)
