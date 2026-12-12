@@ -1,11 +1,28 @@
-# Сметки
+<div align="center">
+  <img src="docs/images/icon.png" alt="Сметки" width="112" />
 
-[![Build](https://github.com/Nanich87/my-expenses/actions/workflows/build.yml/badge.svg)](https://github.com/Nanich87/my-expenses/actions/workflows/build.yml)
+  <h1>Сметки</h1>
 
-**Български** · [English](README.md)
+  <p>Просто мобилно приложение за следене на битовите сметки:<br />вода, ток, парно и топла вода. Написано на NativeScript с чист TypeScript.</p>
 
-Просто мобилно приложение за следене на битовите сметки: вода, ток, парно и топла вода.
-Написано на [NativeScript](https://nativescript.org) с чист TypeScript.
+<a href="README.bg.md"><img src="https://img.shields.io/badge/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-2b7de9?style=for-the-badge" alt="Български" /></a>
+<a href="README.md"><img src="https://img.shields.io/badge/English-6b7685?style=for-the-badge" alt="English" /></a>
+
+  <br />
+  <br />
+
+<a href="https://github.com/Nanich87/my-expenses/actions/workflows/build.yml"><img src="https://github.com/Nanich87/my-expenses/actions/workflows/build.yml/badge.svg" alt="Build" /></a>
+<img src="https://img.shields.io/badge/NativeScript-9-65adf1?logo=nativescript&logoColor=white" alt="NativeScript 9" />
+<img src="https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Android-34a853?logo=android&logoColor=white" alt="Android" />
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-f0a500" alt="MIT License" /></a>
+</div>
+
+## Снимки от екрана
+
+|                                  Табло                                   |                                    История                                    |                                  Нова сметка                                  |
+| :----------------------------------------------------------------------: | :---------------------------------------------------------------------------: | :---------------------------------------------------------------------------: |
+| <img src="docs/images/screenshot-bg-home.png" alt="Табло" width="250" /> | <img src="docs/images/screenshot-bg-history.png" alt="История" width="250" /> | <img src="docs/images/screenshot-bg-add.png" alt="Нова сметка" width="250" /> |
 
 ## Възможности
 
