@@ -1,0 +1,50 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" navigatingTo="onNavigatingTo" class="page">
+  <ActionBar title="{{ t.appTitle }}" class="action-bar">
+    <ActionItem tap="onLangTap" ios.position="right" android.position="actionBar">
+      <Label text="{{ t.langToggle }}" class="action-item" />
+    </ActionItem>
+  </ActionBar>
+
+  <GridLayout rows="*, auto">
+    <ScrollView row="0">
+      <StackLayout class="content">
+        <StackLayout class="summary">
+          <Label text="{{ yearTitle }}" class="summary-label" />
+          <Label text="{{ yearTotalText }}" class="summary-amount" />
+          <Label text="{{ monthTotalText }}" class="summary-sub" />
+          <Label text="{{ yearCompareText }}" class="summary-sub" textWrap="true" />
+        </StackLayout>
+
+        <Repeater items="{{ cards }}">
+          <Repeater.itemTemplate>
+            <GridLayout
+              columns="auto, *, auto"
+              rows="auto, auto"
+              class="{{ cardClass }}"
+              tap="onCardTap"
+            >
+              <Label row="0" rowSpan="2" col="0" text="{{ icon }}" class="card-icon" />
+              <Label row="0" col="1" text="{{ title }}" class="card-title" textWrap="true" />
+              <Label row="1" col="1" text="{{ monthText }}" class="card-sub" />
+              <Label row="0" col="2" text="{{ amountText }}" class="card-amount" />
+              <Label row="1" col="2" text="{{ trendText }}" class="{{ trendClass }}" />
+            </GridLayout>
+          </Repeater.itemTemplate>
+        </Repeater>
+
+        <Label text="{{ t.tapHint }}" class="hint" />
+
+        <Label text="{{ t.backup }}" class="section-title" />
+        <StackLayout class="backup">
+          <Label text="{{ t.backupHint }}" class="row-sub" textWrap="true" />
+          <GridLayout columns="*, *" class="backup-buttons">
+            <Button col="0" text="{{ t.exportButton }}" tap="onExportTap" class="btn-secondary" />
+            <Button col="1" text="{{ t.importButton }}" tap="onImportTap" class="btn-secondary" />
+          </GridLayout>
+        </StackLayout>
+      </StackLayout>
+    </ScrollView>
+
+    <Button row="1" text="{{ t.addBill }}" tap="onAddTap" class="btn-primary" />
+  </GridLayout>
+</Page>

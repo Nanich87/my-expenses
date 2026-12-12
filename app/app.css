@@ -1,0 +1,237 @@
+/* Цветове: вода #2b7de9, ток #f0a500, парно #e8590c */
+
+.page {
+  background-color: #f4f6f9;
+  color: #1c2430;
+}
+
+.action-bar {
+  background-color: #1c2430;
+  color: #ffffff;
+}
+.action-item {
+  color: #ffffff;
+  font-size: 16;
+  font-weight: bold;
+  padding: 8 16;
+}
+
+.content {
+  padding: 16;
+}
+
+/* Обобщение */
+.summary {
+  background-color: #1c2430;
+  border-radius: 16;
+  padding: 20;
+  margin-bottom: 16;
+}
+.summary-label {
+  color: #aab4c3;
+  font-size: 14;
+}
+.summary-amount {
+  color: #ffffff;
+  font-size: 34;
+  font-weight: bold;
+  margin: 4 0;
+}
+.summary-sub {
+  color: #aab4c3;
+  font-size: 13;
+  margin-top: 2;
+}
+
+/* Карти */
+.card {
+  background-color: #ffffff;
+  border-radius: 14;
+  padding: 16;
+  margin-bottom: 12;
+  border-left-width: 6;
+}
+.card-water {
+  border-left-color: #2b7de9;
+}
+.card-electricity {
+  border-left-color: #f0a500;
+}
+.card-heating {
+  border-left-color: #e8590c;
+}
+
+.card-icon {
+  font-size: 30;
+  margin-right: 14;
+  vertical-align: middle;
+}
+.card-title {
+  font-size: 18;
+  font-weight: bold;
+}
+.card-sub {
+  font-size: 13;
+  color: #6b7685;
+}
+.card-amount {
+  font-size: 20;
+  font-weight: bold;
+  text-align: right;
+}
+.card-trend {
+  font-size: 13;
+  text-align: right;
+  color: #6b7685;
+}
+.trend-up {
+  color: #d63a3a;
+}
+.trend-down {
+  color: #2f9e44;
+}
+
+.hint {
+  color: #8a94a3;
+  font-size: 13;
+  text-align: center;
+  margin-top: 8;
+}
+
+/* Бутони */
+.btn-primary {
+  background-color: #2b7de9;
+  color: #ffffff;
+  font-size: 17;
+  font-weight: bold;
+  border-radius: 12;
+  height: 52;
+  margin: 12 16;
+}
+.btn-danger {
+  background-color: transparent;
+  color: #d63a3a;
+  font-size: 16;
+  margin: 0 16;
+}
+.btn-round {
+  background-color: #ffffff;
+  color: #1c2430;
+  font-size: 24;
+  width: 48;
+  height: 48;
+  border-radius: 24;
+}
+
+/* Архив */
+.backup {
+  background-color: #ffffff;
+  border-radius: 14;
+  padding: 14;
+  margin-bottom: 16;
+}
+.backup-buttons {
+  margin-top: 10;
+}
+.btn-secondary {
+  background-color: #e8eef7;
+  color: #1c2430;
+  font-size: 15;
+  font-weight: bold;
+  border-radius: 10;
+  height: 46;
+  margin: 0 4;
+  text-transform: none;
+}
+
+/* История */
+.section-title {
+  font-size: 15;
+  font-weight: bold;
+  color: #6b7685;
+  margin: 16 0 8 0;
+}
+.chart {
+  background-color: #ffffff;
+  border-radius: 14;
+  padding: 12 8;
+  height: 180;
+}
+.chart-column {
+  margin: 0 2;
+}
+.chart-value {
+  font-size: 10;
+  color: #6b7685;
+  text-align: center;
+}
+.chart-bar {
+  border-radius: 4 4 0 0;
+  margin: 2 3;
+}
+.bar-water {
+  background-color: #2b7de9;
+}
+.bar-electricity {
+  background-color: #f0a500;
+}
+.bar-heating {
+  background-color: #e8590c;
+}
+.chart-label {
+  font-size: 10;
+  color: #6b7685;
+  text-align: center;
+}
+
+.row {
+  background-color: #ffffff;
+  border-radius: 10;
+  padding: 12 14;
+  margin-bottom: 6;
+}
+.row-title {
+  font-size: 16;
+}
+.row-sub {
+  font-size: 12;
+  color: #8a94a3;
+}
+.row-amount {
+  font-size: 17;
+  font-weight: bold;
+  vertical-align: middle;
+}
+
+/* Форма */
+.field-label {
+  font-size: 14;
+  color: #6b7685;
+  margin: 14 0 6 0;
+}
+.segmented {
+  selected-background-color: #2b7de9;
+}
+.month-picker {
+  vertical-align: middle;
+}
+.month-text {
+  font-size: 18;
+  font-weight: bold;
+  text-align: center;
+  vertical-align: middle;
+}
+.input {
+  background-color: #ffffff;
+  border-radius: 10;
+  padding: 12;
+  font-size: 16;
+}
+.input-amount {
+  font-size: 26;
+  font-weight: bold;
+}
+.switch-row {
+  margin-top: 6;
+  vertical-align: middle;
+}

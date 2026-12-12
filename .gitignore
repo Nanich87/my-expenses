@@ -1,0 +1,10 @@
+node_modules/
+platforms/
+hooks/
+*.js.map
+.DS_Store
+
+# Лични данни / personal data
+Разходи.md
+app/data/seed-rows.ts
+*.apk

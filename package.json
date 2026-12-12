@@ -1,0 +1,30 @@
+{
+  "name": "my-expenses",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Следене на разходи за вода, ток и парно",
+  "main": "app/app.ts",
+  "scripts": {
+    "postinstall": "node scripts/ensure-seed-rows.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@nativescript/core": "~9.1.0"
+  },
+  "devDependencies": {
+    "@nativescript/android": "9.1.3",
+    "@nativescript/types": "~9.0.0",
+    "@nativescript/webpack": "~5.0.25",
+    "@prettier/plugin-xml": "^3.4.2",
+    "prettier": "^3.10.2",
+    "typescript": "~6.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nanich87/my-expenses.git"
+  },
+  "author": "Nanko Geshkov"
+}

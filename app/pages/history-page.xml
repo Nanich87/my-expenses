@@ -1,0 +1,41 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" navigatingTo="onNavigatingTo" class="page">
+  <ActionBar title="{{ title }}" class="action-bar">
+    <ActionItem tap="onAddTap" ios.position="right" android.position="actionBar">
+      <Label text="{{ t.add }}" class="action-item" />
+    </ActionItem>
+  </ActionBar>
+
+  <ScrollView>
+    <StackLayout class="content">
+      <Label text="{{ t.last12 }}" class="section-title" />
+      <GridLayout id="chart" class="chart" />
+
+      <Label text="{{ t.byYear }}" class="section-title" />
+      <Repeater items="{{ years }}">
+        <Repeater.itemTemplate>
+          <GridLayout columns="*, auto" rows="auto, auto" class="row">
+            <Label row="0" col="0" text="{{ year }}" class="row-title" />
+            <Label row="1" col="0" text="{{ avgText }}" class="row-sub" />
+            <Label row="0" rowSpan="2" col="1" text="{{ totalText }}" class="row-amount" />
+          </GridLayout>
+        </Repeater.itemTemplate>
+      </Repeater>
+
+      <Label text="{{ t.allBills }}" class="section-title" />
+      <Label
+        text="{{ t.noEntriesYet }}"
+        class="hint"
+        visibility="{{ hasEntries ? 'collapsed' : 'visible' }}"
+      />
+      <Repeater items="{{ items }}">
+        <Repeater.itemTemplate>
+          <GridLayout columns="*, auto" rows="auto, auto" class="row" tap="onItemTap">
+            <Label row="0" col="0" text="{{ monthText }}" class="row-title" />
+            <Label row="1" col="0" text="{{ detailText }}" class="row-sub" />
+            <Label row="0" rowSpan="2" col="1" text="{{ amountText }}" class="row-amount" />
+          </GridLayout>
+        </Repeater.itemTemplate>
+      </Repeater>
+    </StackLayout>
+  </ScrollView>
+</Page>

@@ -1,0 +1,42 @@
+<Page xmlns="http://schemas.nativescript.org/tns.xsd" navigatingTo="onNavigatingTo" class="page">
+  <ActionBar title="{{ title }}" class="action-bar" />
+
+  <ScrollView>
+    <StackLayout class="content">
+      <Label text="{{ t.type }}" class="field-label" />
+      <SegmentedBar id="typeBar" class="segmented" />
+
+      <Label text="{{ t.month }}" class="field-label" />
+      <GridLayout columns="auto, *, auto" class="month-picker">
+        <Button col="0" text="‹" tap="onPrevMonth" class="btn-round" />
+        <Label col="1" text="{{ monthText }}" class="month-text" />
+        <Button col="2" text="›" tap="onNextMonth" class="btn-round" />
+      </GridLayout>
+
+      <Label text="{{ t.amount }}" class="field-label" />
+      <TextField
+        text="{{ amountText }}"
+        hint="{{ t.amountHint }}"
+        keyboardType="number"
+        returnKeyType="done"
+        class="input input-amount"
+      />
+
+      <GridLayout columns="*, auto" class="switch-row">
+        <Label col="0" text="{{ t.paid }}" class="field-label" />
+        <Switch col="1" checked="{{ paid }}" />
+      </GridLayout>
+
+      <Label text="{{ t.note }}" class="field-label" />
+      <TextField text="{{ note }}" hint="{{ t.noteHint }}" class="input" />
+
+      <Button text="{{ t.save }}" tap="onSave" class="btn-primary" />
+      <Button
+        text="{{ t.delete }}"
+        tap="onDelete"
+        class="btn-danger"
+        visibility="{{ isEdit ? 'visible' : 'collapsed' }}"
+      />
+    </StackLayout>
+  </ScrollView>
+</Page>
