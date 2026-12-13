@@ -94,7 +94,7 @@ function buildChart(chart: GridLayout, months: { month: string; entry?: Entry }[
     column.className = 'chart-column';
 
     const value = new Label();
-    value.text = entry ? entry.amount.toFixed(0) : '—';
+    value.text = entry ? entry.amount.toFixed(1) : '—';
     value.className = 'chart-value';
 
     const bar = new ContentView();
