@@ -24,11 +24,11 @@
 
       <GridLayout columns="*, auto" class="switch-row">
         <Label col="0" text="{{ t.paid }}" class="field-label" />
-        <Switch col="1" checked="{{ paid }}" />
+        <Switch col="1" checked="{{ isPaid }}" />
       </GridLayout>
 
       <Label text="{{ t.note }}" class="field-label" />
-      <TextField text="{{ note }}" hint="{{ t.noteHint }}" class="input" />
+      <TextField text="{{ noteText }}" hint="{{ t.noteHint }}" class="input" />
 
       <Button text="{{ t.save }}" tap="onSave" class="btn-primary" />
       <Button

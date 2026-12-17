@@ -36,22 +36,24 @@ export function onNavigatingTo(args: NavigatedData) {
   });
   typeBar.selectedIndex = UTILITY_ORDER.indexOf(type);
 
+  // Имената тук не бива да съвпадат с ключ от t, ползван в XML (напр. paid и t.paid):
+  // при промяна NativeScript влиза в безкраен цикъл и приложението забива.
   vm = fromObject({
     t: s,
     title: editing ? s.editBill : s.newBill,
     isEdit: !!editing,
-    month,
+    selectedMonth: month,
     monthText: monthLabel(month),
     amountText: editing ? formatNumber(editing.amount) : '',
-    paid: editing?.paid ?? false,
-    note: editing?.note ?? '',
+    isPaid: editing?.paid ?? false,
+    noteText: editing?.note ?? '',
   });
   page.bindingContext = vm;
 }
 
 function changeMonth(delta: number) {
-  const month = shiftMonth(vm.get('month'), delta);
-  vm.set('month', month);
+  const month = shiftMonth(vm.get('selectedMonth'), delta);
+  vm.set('selectedMonth', month);
   vm.set('monthText', monthLabel(month));
 }
 
@@ -76,7 +78,7 @@ export async function onSave() {
   }
 
   const type = UTILITY_ORDER[typeBar.selectedIndex];
-  const month: string = vm.get('month');
+  const month: string = vm.get('selectedMonth');
   const existing = store.get(type, month);
 
   if (existing && existing.id !== editing?.id) {
@@ -89,7 +91,7 @@ export async function onSave() {
     if (!replace) return;
   }
 
-  const note = String(vm.get('note') ?? '').trim();
+  const note = String(vm.get('noteText') ?? '').trim();
   // Старата сума в лева остава само ако сумата не е променяна.
   const keepOriginal = editing?.originalAmount != null && editing.amount === amount;
 
@@ -98,7 +100,7 @@ export async function onSave() {
       type,
       month,
       amount,
-      paid: !!vm.get('paid'),
+      paid: !!vm.get('isPaid'),
       ...(note ? { note } : {}),
       ...(keepOriginal
         ? { originalAmount: editing!.originalAmount, originalCurrency: 'BGN' as const }
