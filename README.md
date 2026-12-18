@@ -3,7 +3,7 @@
 
   <h1>Bills</h1>
 
-  <p>A simple mobile app for tracking household utility bills:<br />water, electricity, heating and hot water. Built with NativeScript and plain TypeScript.</p>
+  <p>A simple mobile app for tracking household utility bills:<br />water, electricity, heating and hot water, mobile services. Built with NativeScript and plain TypeScript.</p>
 
 <a href="README.bg.md"><img src="https://img.shields.io/badge/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-6b7685?style=for-the-badge" alt="Български" /></a>
 <a href="README.md"><img src="https://img.shields.io/badge/English-2b7de9?style=for-the-badge" alt="English" /></a>
@@ -92,7 +92,7 @@ App_Resources/           icons, app name, Android/iOS settings
 }
 ```
 
-`type` is `water`, `electricity` or `heating`; `amount` is in EUR.
+`type` is `water`, `electricity`, `heating` or `mobile`; `amount` is in EUR.
 Optional fields: `note`, plus `originalAmount` and `originalCurrency: "BGN"` for bills paid in BGN.
 
 ## Code

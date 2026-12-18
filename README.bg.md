@@ -3,7 +3,7 @@
 
   <h1>Сметки</h1>
 
-  <p>Просто мобилно приложение за следене на битовите сметки:<br />вода, ток, парно и топла вода. Написано на NativeScript с чист TypeScript.</p>
+  <p>Просто мобилно приложение за следене на битовите сметки:<br />вода, ток, парно и топла вода, мобилни услуги. Написано на NativeScript с чист TypeScript.</p>
 
 <a href="README.bg.md"><img src="https://img.shields.io/badge/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-2b7de9?style=for-the-badge" alt="Български" /></a>
 <a href="README.md"><img src="https://img.shields.io/badge/English-6b7685?style=for-the-badge" alt="English" /></a>
@@ -93,7 +93,7 @@ App_Resources/           иконки, име на приложението, н�
 }
 ```
 
-`type` е `water`, `electricity` или `heating`; `amount` е в евро. Незадължителни полета: `note`,
+`type` е `water`, `electricity`, `heating` или `mobile`; `amount` е в евро. Незадължителни полета: `note`,
 `originalAmount` и `originalCurrency: "BGN"` за сметки, платени в лева.
 
 ## Код

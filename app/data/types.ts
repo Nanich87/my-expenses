@@ -1,4 +1,4 @@
-export type UtilityType = 'water' | 'electricity' | 'heating';
+export type UtilityType = 'water' | 'electricity' | 'heating' | 'mobile';
 
 export interface Entry {
   /** Уникален ключ: един запис на вид разход за месец. */
@@ -15,13 +15,14 @@ export interface Entry {
   originalCurrency?: 'BGN';
 }
 
-export const UTILITY_ORDER: UtilityType[] = ['water', 'electricity', 'heating'];
+export const UTILITY_ORDER: UtilityType[] = ['water', 'electricity', 'heating', 'mobile'];
 
 /** Имената на видовете са в i18n.ts. */
 export const UTILITY_ICONS: Record<UtilityType, string> = {
   water: '💧',
   electricity: '⚡',
   heating: '🔥',
+  mobile: '📱',
 };
 
 export function entryId(type: UtilityType, month: string): string {

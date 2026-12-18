@@ -60,6 +60,9 @@
 .card-heating {
   border-left-color: #e8590c;
 }
+.card-mobile {
+  border-left-color: #7048e8;
+}
 
 .card-icon {
   font-size: 30;
@@ -177,6 +180,9 @@
 }
 .bar-heating {
   background-color: #e8590c;
+}
+.bar-mobile {
+  background-color: #7048e8;
 }
 .chart-label {
   font-size: 10;

@@ -125,8 +125,13 @@ const STRINGS: Record<Lang, Strings> = {
     replaceConfirm: (count) =>
       `Текущите сметки (${count}) ще бъдат изтрити и заменени с архива. Продължаваш ли?`,
     importDone: (count) => `Импортирани сметки: ${count}`,
-    utilities: { water: 'Вода', electricity: 'Ток', heating: 'Парно и топла вода' },
-    segments: { water: 'Вода', electricity: 'Ток', heating: 'ТЕЦ' },
+    utilities: {
+      water: 'Вода',
+      electricity: 'Ток',
+      heating: 'Парно и топла вода',
+      mobile: 'Мобилни услуги',
+    },
+    segments: { water: 'Вода', electricity: 'Ток', heating: 'ТЕЦ', mobile: 'GSM' },
     months: [
       'Януари',
       'Февруари',
@@ -214,8 +219,13 @@ const STRINGS: Record<Lang, Strings> = {
     replaceConfirm: (count) =>
       `Your current bills (${count}) will be deleted and replaced by the backup. Continue?`,
     importDone: (count) => `Bills imported: ${count}`,
-    utilities: { water: 'Water', electricity: 'Electricity', heating: 'Heating & hot water' },
-    segments: { water: 'Water', electricity: 'Power', heating: 'Heat' },
+    utilities: {
+      water: 'Water',
+      electricity: 'Electricity',
+      heating: 'Heating & hot water',
+      mobile: 'Mobile services',
+    },
+    segments: { water: 'Water', electricity: 'Power', heating: 'Heat', mobile: 'Mobile' },
     months: [
       'January',
       'February',
