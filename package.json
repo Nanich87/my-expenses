@@ -1,6 +1,6 @@
 {
   "name": "my-expenses",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "private": true,
   "description": "Следене на разходи за вода, ток и парно",
   "main": "app/app.ts",
